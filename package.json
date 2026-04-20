@@ -1,0 +1,11 @@
+{
+  "name": "real-time-multiplayer-quiz-platform",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "reset:data": "node server/scripts/reset-db.js"
+  }
+}

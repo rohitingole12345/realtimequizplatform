@@ -1,0 +1,253 @@
+{
+  "users": [
+    {
+      "id": "c24c3045-545f-43bf-aec7-84e740f65738",
+      "name": "rohit",
+      "email": "rohit@gmail.com",
+      "passwordHash": "$2b$10$ZGVPnCbltprSRqkkxlVccuepuzw7qKQIMHukzXiPLFFmpJUGX07eS",
+      "createdAt": "2026-04-19T19:05:25.734Z"
+    }
+  ],
+  "games": [
+    {
+      "id": "e9ff2c0a-4bc0-4f38-acac-c33912c198c6",
+      "roomCode": "FHJPY5",
+      "roomName": "123",
+      "createdAt": "2026-04-19T19:06:41.870Z",
+      "leaderboard": [
+        {
+          "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+          "name": "rohit",
+          "score": 530,
+          "rank": 1
+        }
+      ],
+      "questionHistory": [
+        {
+          "questionId": "q1",
+          "prompt": "Which technology is best known for enabling real-time two-way communication between browser and server?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "Socket.IO / WebSockets",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "a",
+              "isCorrect": true,
+              "pointsEarned": 160
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 160,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q2",
+          "prompt": "What is the main benefit of a live leaderboard in a multiplayer quiz?",
+          "correctAnswer": "b",
+          "correctAnswerLabel": "It shows player rankings instantly",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "b",
+              "isCorrect": true,
+              "pointsEarned": 200
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 360,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q3",
+          "prompt": "Which React hook is commonly used to keep local component state such as the selected answer?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "useState",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "a",
+              "isCorrect": true,
+              "pointsEarned": 170
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 530,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q4",
+          "prompt": "In a quiz platform, why might response time affect score?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "To reward faster correct answers",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "b",
+              "isCorrect": false,
+              "pointsEarned": 0
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 530,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q5",
+          "prompt": "Which backend tool in this project helps define HTTP routes and APIs?",
+          "correctAnswer": "b",
+          "correctAnswerLabel": "Express.js",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "a",
+              "isCorrect": false,
+              "pointsEarned": 0
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 530,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9b09da3-dfce-439c-80dc-c2a8c82e8244",
+      "roomCode": "666ENR",
+      "roomName": "rohit's Room",
+      "createdAt": "2026-04-19T19:17:56.857Z",
+      "leaderboard": [
+        {
+          "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+          "name": "rohit",
+          "score": 0,
+          "rank": 1
+        }
+      ],
+      "questionHistory": [
+        {
+          "questionId": "q1",
+          "prompt": "Which technology is best known for enabling real-time two-way communication between browser and server?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "Socket.IO / WebSockets",
+          "answers": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "answerId": "b",
+              "isCorrect": false,
+              "pointsEarned": 0
+            }
+          ],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 0,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q2",
+          "prompt": "What is the main benefit of a live leaderboard in a multiplayer quiz?",
+          "correctAnswer": "b",
+          "correctAnswerLabel": "It shows player rankings instantly",
+          "answers": [],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 0,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q3",
+          "prompt": "Which React hook is commonly used to keep local component state such as the selected answer?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "useState",
+          "answers": [],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 0,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q4",
+          "prompt": "In a quiz platform, why might response time affect score?",
+          "correctAnswer": "a",
+          "correctAnswerLabel": "To reward faster correct answers",
+          "answers": [],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 0,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "questionId": "q5",
+          "prompt": "Which backend tool in this project helps define HTTP routes and APIs?",
+          "correctAnswer": "b",
+          "correctAnswerLabel": "Express.js",
+          "answers": [],
+          "leaderboard": [
+            {
+              "userId": "c24c3045-545f-43bf-aec7-84e740f65738",
+              "name": "rohit",
+              "score": 0,
+              "connected": true,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
